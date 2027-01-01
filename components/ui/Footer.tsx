@@ -64,6 +64,23 @@ export function Footer() {
               </a>
               {' '}· BlindspotLab
             </p>
+            {/* MatchMind's Arcapush listing. The badge is an SVG drawn by arcapush.com (dark version for this footer);
+                the image loads with no referrer, and the link keeps its referrer so Arcapush can count the visits. */}
+            <a
+              href="https://arcapush.com/agents/matchmind"
+              target="_blank"
+              rel="noopener"
+              style={{ display: 'inline-block', marginTop: '16px', lineHeight: 0 }}
+            >
+              <img
+                src="https://arcapush.com/badge/agent/matchmind?theme=dark"
+                alt="MatchMind on Arcapush"
+                height={28}
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                style={{ display: 'block', height: '28px', width: 'auto' }}
+              />
+            </a>
           </div>
 
           {/* Project column */}
