@@ -98,7 +98,7 @@ export default async function OpenGraphImage() {
             paddingTop: 24,
           }}
         >
-          <span style={{ fontSize: 18, color: BRAND.inkMuted }}>Built by @mojeebeth · BlindspotLab</span>
+          <span style={{ fontSize: 18, color: BRAND.inkMuted }}>Built by @mojeebdev · BlindspotLab</span>
           <span style={{ fontSize: 18, color: BRAND.gold }}>app.matchmind.xyz</span>
         </div>
       </div>

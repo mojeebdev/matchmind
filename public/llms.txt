@@ -24,7 +24,7 @@ MatchMind does not provide:
 
 ## Contact
 
-- Builder: [Mojeeb Titilayo](https://x.com/mojeebeth) (@mojeebeth)
+- Builder: [Mojeeb Titilayo](https://x.com/mojeebdev) (@mojeebdev)
 - Organization: [BlindspotLab](https://blindspotlab.xyz)
 - Source: [github.com/mojeebdev/matchmind](https://github.com/mojeebdev/matchmind)
 

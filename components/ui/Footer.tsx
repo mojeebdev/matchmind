@@ -55,12 +55,12 @@ export function Footer() {
             }}>
               Built by{' '}
               <a
-                href="https://x.com/mojeebeth"
+                href="https://x.com/mojeebdev"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ color: 'var(--gold)', textDecoration: 'none' }}
               >
-                @mojeebeth
+                @mojeebdev
               </a>
               {' '}· BlindspotLab
             </p>
@@ -162,7 +162,7 @@ export function Footer() {
               marginBottom: '16px',
             }}>Connect</span>
             {[
-              { label: '@mojeebeth on X', href: 'https://x.com/mojeebeth' },
+              { label: '@mojeebdev on X', href: 'https://x.com/mojeebdev' },
               { label: 'BlindspotLab', href: 'https://blindspotlab.xyz' },
               { label: 'mojeeb.xyz', href: 'https://mojeeb.xyz' },
               { label: '@GoogleCloud', href: 'https://x.com/googlecloud' },

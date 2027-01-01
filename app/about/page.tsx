@@ -105,12 +105,12 @@ export default function AboutPage() {
               </a>{' '}
               (
               <a
-                href="https://x.com/mojeebeth"
+                href="https://x.com/mojeebdev"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ color: 'var(--gold)', textDecoration: 'none' }}
               >
-                @mojeebeth
+                @mojeebdev
               </a>
               ) at{' '}
               <a

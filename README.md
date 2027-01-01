@@ -298,7 +298,7 @@ Scrims (`--scrim-*` in `styles/globals.css`) keep stadium art visible while text
 
 ## Builder
 
-Built by **Mojeeb Titilayo** ([@mojeebeth](https://x.com/mojeebeth))  
+Built by **Mojeeb Titilayo** ([@mojeebdev](https://x.com/mojeebdev))  
 Studio: [BlindspotLab](https://blindspotlab.xyz) · Lagos, Nigeria  
 Portfolio: [mojeeb.xyz](https://mojeeb.xyz)
 
