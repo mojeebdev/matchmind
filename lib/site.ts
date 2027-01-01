@@ -14,8 +14,8 @@ export const siteConfig = {
   backgroundColor: '#08090A',
   creator: {
     name: 'Mojeeb Titilayo',
-    handle: '@mojeebeth',
-    url: 'https://x.com/mojeebeth',
+    handle: '@mojeebdev',
+    url: 'https://x.com/mojeebdev',
   },
   organization: {
     name: 'BlindspotLab',

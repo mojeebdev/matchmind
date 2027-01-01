@@ -54,7 +54,7 @@ export const siteFaqs = [
   {
     question: 'Who built MatchMind?',
     answer:
-      'MatchMind was built by Mojeeb Titilayo (@mojeebeth) at BlindspotLab for the Google Cloud Rapid Agent Hackathon 2026, MongoDB Partner Track.',
+      'MatchMind was built by Mojeeb Titilayo (@mojeebdev) at BlindspotLab for the Google Cloud Rapid Agent Hackathon 2026, MongoDB Partner Track.',
   },
   {
     question: 'Is MatchMind free to use?',
